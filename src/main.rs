@@ -1,4 +1,5 @@
 mod common;
+mod entity;
 mod errors;
 mod health;
 mod routers;
